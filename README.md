@@ -15,4 +15,4 @@ A simple C++ Bank Management Application.
 - File Handling
 
 ## Author
-Your Name
+AYAN SAYYED
